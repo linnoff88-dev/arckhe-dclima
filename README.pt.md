@@ -2,7 +2,7 @@
 
 > Tradução para português do README original. [English](README.md)
 
-[![arckhe-dclima — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-dclima/)
+[![arckhe-dclima — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-dclima/guia/)
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
